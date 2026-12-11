@@ -1,55 +1,221 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEW AI INDIA</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
-        header {
-            padding: 25px;
-            background: #080f1e;
-        }
-        h1 { color: #38bdf8; }
-        .hero { padding: 65px 15px; }
-        .hero p { font-size: 18px; }
-        .btn {
-            display: inline-block;
-            background: #0284c7;
-            color: white;
-            padding: 13px 25px;
-            border-radius: 8px;
-            text-decoration: none;
-        }
-        .tools {
-            padding: 25px;
-            background: #1e293b;
-            margin: 20px;
-            border-radius: 12px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEW AI INDIA | AI Platform</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Arial,sans-serif;
+ background:#080f1e;
+ color:white;
+ line-height:1.6;
+}
+header{
+ background:#111c30;
+ padding:18px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.logo{font-size:25px;font-weight:bold;color:#38bdf8}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:15px}
+button{
+ cursor:pointer;border:0;border-radius:8px;
+ padding:11px 17px;font-weight:bold;
+}
+.lang{background:#26364f;color:white}
+.login{background:#0284c7;color:white}
+.hero{
+ text-align:center;padding:85px 18px;
+ background:linear-gradient(135deg,#101e38,#173d64);
+}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{font-size:19px;color:#d4e4f8;margin-bottom:25px}
+.primary{
+ background:#0ea5e9;color:white;
+ padding:15px 25px;font-size:17px;
+}
+section{padding:65px 6%;text-align:center}
+.section-title{font-size:32px;margin-bottom:12px}
+.subtitle{color:#b8c7dc;margin-bottom:35px}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:#17243a;padding:28px 18px;
+ border:1px solid #293d5b;border-radius:15px;
+ transition:.2s;
+}
+.card:hover{transform:translateY(-5px);border-color:#38bdf8}
+.card .emoji{font-size:38px}
+.card h3{margin:12px 0;color:#38bdf8}
+.card p{color:#c2cede;font-size:14px}
+.about{
+ background:#111c30;
+}
+.about p{max-width:700px;margin:15px auto;color:#c2cede}
+footer{
+ background:#050a14;text-align:center;
+ padding:28px;color:#9aabc2;
+}
+footer a{color:#38bdf8;text-decoration:none}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center}
+ .hero h1{font-size:32px}
+ section{padding:48px 5%}
+ .section-title{font-size:27px}
+}
+</style>
 </head>
+
 <body>
-    <header>
-        <h1>NEW AI INDIA</h1>
-        <p>India's AI Platform</p>
-    </header>
 
-    <section class="hero">
-        <h2>Welcome to NEW AI INDIA</h2>
-        <p>Discover the Power of Artificial Intelligence</p>
-        <a class="btn" href="#tools">Explore AI Tools</a>
-    </section>
+<header>
+ <div class="logo">🇮🇳 NEW AI INDIA</div>
 
-    <section id="tools" class="tools">
-        <h2>AI Tools</h2>
-        <p>Explore the Future of Artificial Intelligence.</p>
-    </section>
+ <nav>
+  <a href="#home" data-en="Home" data-hi="होम">Home</a>
+  <a href="#tools" data-en="AI Tools" data-hi="AI टूल्स">AI Tools</a>
+  <a href="#about" data-en="About Us" data-hi="हमारे बारे में">About Us</a>
+  <button class="lang" onclick="changeLanguage()" id="langBtn">हिंदी</button>
+  <a href="#login"><button class="login" data-en="Login" data-hi="लॉगिन">Login</button></a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1 data-en="Welcome to NEW AI INDIA"
+ data-hi="NEW AI INDIA में आपका स्वागत है">
+ Welcome to NEW AI INDIA
+ </h1>
+
+ <p data-en="Your One Stop AI Platform"
+ data-hi="आपका अपना AI प्लेटफॉर्म">
+ Your One Stop AI Platform
+ </p>
+
+ <a href="#tools">
+ <button class="primary"
+ data-en="Explore AI Tools"
+ data-hi="AI टूल्स देखें">Explore AI Tools</button>
+ </a>
+</div>
+
+<section id="tools">
+ <h2 class="section-title" data-en="Explore AI Tools"
+ data-hi="AI टूल्स इस्तेमाल करें">Explore AI Tools</h2>
+
+ <p class="subtitle" data-en="Discover the power of Artificial Intelligence"
+ data-hi="आर्टिफिशियल इंटेलिजेंस की ताकत जानें">
+ Discover the power of Artificial Intelligence
+ </p>
+
+ <div class="cards">
+
+  <div class="card">
+   <div class="emoji">💬</div>
+   <h3>AI Chat</h3>
+   <p data-en="Ask questions and get AI assistance."
+   data-hi="सवाल पूछें और AI से सहायता पाएँ।">
+   Ask questions and get AI assistance.
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🎨</div>
+   <h3>AI Image</h3>
+   <p data-en="Create amazing images with AI."
+   data-hi="AI की मदद से शानदार तस्वीरें बनाएँ।">
+   Create amazing images with AI.
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🎬</div>
+   <h3>AI Video</h3>
+   <p data-en="Explore AI video creation tools."
+   data-hi="AI से वीडियो बनाने के टूल्स देखें।">
+   Explore AI video creation tools.
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">✍️</div>
+   <h3>AI Writing</h3>
+   <p data-en="Write articles, stories and content."
+   data-hi="लेख, कहानियाँ और कंटेंट लिखें।">
+   Write articles, stories and content.
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">💻</div>
+   <h3>AI Coding</h3>
+   <p data-en="Learn and explore coding with AI."
+   data-hi="AI के साथ कोडिंग सीखें।">
+   Learn and explore coding with AI.
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📚</div>
+   <h3>AI Study</h3>
+   <p data-en="Make learning easier with AI."
+   data-hi="AI से पढ़ाई को आसान बनाएँ।">
+   Make learning easier with AI.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="about" id="about">
+ <h2 class="section-title" data-en="About NEW AI INDIA"
+ data-hi="NEW AI INDIA के बारे में">About NEW AI INDIA</h2>
+
+ <p data-en="Our vision is to bring multiple AI tools together on one platform, making artificial intelligence easier to explore and use."
+ data-hi="हमारा लक्ष्य कई AI टूल्स को एक प्लेटफॉर्म पर लाना है, ताकि हर व्यक्ति आसानी से AI का इस्तेमाल कर सके।">
+ Our vision is to bring multiple AI tools together on one platform.
+ </p>
+</section>
+
+<section id="login">
+ <h2 class="section-title" data-en="User Login"
+ data-hi="यूजर लॉगिन">User Login</h2>
+ <p class="subtitle" data-en="User accounts are coming soon."
+ data-hi="यूजर अकाउंट की सुविधा जल्द आएगी।">
+ User accounts are coming soon.
+ </p>
+</section>
+
+<footer>
+ <p>© 2026 NEW AI INDIA | All Rights Reserved</p>
+ <p>Made for India 🇮🇳</p>
+</footer>
+
+<script>
+let hindi=false;
+
+function changeLanguage(){
+ hindi=!hindi;
+
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=hindi?el.dataset.hi:el.dataset.en;
+ });
+
+ document.documentElement.lang=hindi?"hi":"en";
+ document.getElementById("langBtn").textContent=
+ hindi?"English":"हिंदी";
+}
+</script>
+
 </body>
 </html>

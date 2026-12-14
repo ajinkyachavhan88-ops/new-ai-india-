@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEW AI INDIA | AI Chat</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080f1e;color:white;font-family:Arial,sans-serif}
+header{background:#111c30;padding:20px;text-align:center;border-bottom:2px solid #168cff}
+header h2{margin:0;color:#35a5ff}
+header p{color:#bbb;font-size:13px}
+.container{max-width:700px;margin:25px auto;padding:15px}
+.chat{height:55vh;min-height:300px;overflow:auto;background:#111c30;border:1px solid #263c5d;border-radius:14px;padding:15px}
+.message{padding:12px;margin:10px 0;border-radius:12px;max-width:90%;line-height:1.5}
+.bot{background:#1c2d48}
+.user{background:#075eaa;margin-left:auto}
+.input-area{display:flex;gap:8px;margin-top:15px}
+input{flex:1;min-width:0;padding:14px;border-radius:10px;border:1px solid #3475b9;background:#111c30;color:white;font-size:16px}
+button{padding:12px 18px;border:0;border-radius:10px;background:#087fe5;color:white;font-weight:bold}
+.note{text-align:center;color:#aaa;font-size:12px;margin-top:15px}
+a{color:#35a5ff}
+</style>
+</head>
+<body>
+<header>
+<h2>NEW AI INDIA</h2>
+<p>आपका अपना AI Assistant</p>
+</header>
+<div class="container">
+<h3>🤖 AI Chat</h3>
+<div class="chat" id="chat">
+<div class="message bot">नमस्ते! NEW AI INDIA में आपका स्वागत है। आप यहाँ अपना सवाल लिख सकते हैं।</div>
+</div>
+<div class="input-area">
+<input id="question" placeholder="अपना सवाल लिखें..." />
+<button onclick="sendMessage()">Send</button>
+</div>
+<p class="note">यह शुरुआती इंटरफेस डेमो है। असली AI जवाब की सुविधा बाद में जोड़ी जाएगी।</p>
+<p><a href="index.html">← वापस Home पर जाएँ</a></p>
+</div>
+<script>
+function sendMessage(){
+let input=document.getElementById("question");
+let chat=document.getElementById("chat");
+let q=input.value.trim();
+if(!q)return;
+let user=document.createElement("div");
+user.className="message user";
+user.textContent=q;
+chat.appendChild(user);
+let bot=document.createElement("div");
+bot.className="message bot";
+bot.textContent="धन्यवाद! AI सेवा अभी जोड़ी जा रही है। जल्द ही यहाँ AI जवाब उपलब्ध होंगे।";
+chat.appendChild(bot);
+input.value="";
+chat.scrollTop=chat.scrollHeight;
+}
+</script>
+</body>
+  </html>
